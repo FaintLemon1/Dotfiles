@@ -13,6 +13,7 @@
       ../../modules/nixos/syncthing.nix
       ../../modules/desktops/sddm.nix
       ../../modules/nixos/maintenance.nix
+      ../../modules/home/ollama.nix
     ];
 
   # Bootloader
@@ -22,7 +23,8 @@
   boot.extraModprobeConfig = ''
   	options thinkpad_acpi fan_control=1
   '';
-
+  boot.binfmt.emulatedSystems = [ "aarch64-linux" ];
+  boot.binfmt.preferStaticEmulators = true;
   # configuration.nix
 	
    # Set your time zone.
