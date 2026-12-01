@@ -36,7 +36,7 @@ hl.config({
 
 hl.config ({
 	general = {
-    border_size = 5,
+    border_size = 1,
 
 		gaps_in = 0,
 		gaps_out = 0,
@@ -47,14 +47,14 @@ hl.config ({
   	},
   	decoration = {
 
-        active_opacity = 0.92,
+        active_opacity = 1,
         inactive_opacity = 0.85,
         fullscreen_opacity = 1.0,
 
     		blur = {
       		enabled = true,
-          size = 6,              -- radio del blur
-          passes = 3,            -- más pasadas = más suave, más costo de GPU
+          size = 10,              -- radio del blur
+          passes = 0,            -- más pasadas = más suave, más costo de GPU
           new_optimizations = true,
           xray = true,          -- true: las ventanas flotantes solo difuminan el wallpaper
           -- ignore_opacity = true, -- difumina aunque la ventana sea casi opaca
@@ -65,7 +65,7 @@ hl.config ({
           popups = true,
     		},
         shadow = {
-          enabled = false,
+          enabled = true,
         },
   	},
 })
