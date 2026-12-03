@@ -103,6 +103,7 @@
 
   # List services that you want to enable:
   #services.desktopManager.plasma6.enable = true;
+  services.fwupd.enable = true;
 
   services.tailscale.enable = true;
 
