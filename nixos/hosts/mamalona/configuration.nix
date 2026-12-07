@@ -115,20 +115,32 @@
 services.tlp = {
   enable = true;
   settings = {
-    CPU_SCALING_GOVERNOR_ON_AC = "performance";
+    CPU_DRIVER_OPMODE_ON_AC = "active";
+    CPU_DRIVER_OPMODE_ON_BAT = "active";
+    CPU_SCALING_GOVERNOR_ON_AC = "powersave";
     CPU_SCALING_GOVERNOR_ON_BAT = "powersave";
 
     CPU_ENERGY_PERF_POLICY_ON_BAT = "power";
-    CPU_ENERGY_PERF_POLICY_ON_AC = "performance";
-
-    CPU_MIN_PERF_ON_AC = 0;
-    CPU_MAX_PERF_ON_AC = 100;
     CPU_MIN_PERF_ON_BAT = 0;
-    CPU_MAX_PERF_ON_BAT = 20;
+    CPU_MAX_PERF_ON_BAT = 50;
+    CPU_BOOST_ON_BAT = 0;
+    CPU_HWP_DYN_BOOST_ON_BAT = 0;
+    PLATFORM_PROFILE_ON_BAT = "low-power";
+
+
+    CPU_ENERGY_PERF_POLICY_ON_AC = "balance_performance";
+    CPU_MIN_PERF_ON_AC = 0;
+    CPU_MAX_PERF_ON_AC = 80;
+    CPU_BOOST_ON_AC = 1;
+    CPU_HWP_DYN_BOOST_ON_AC = 1;
+    PLATFORM_PROFILE_ON_AC = "balanced";
+
+    RUNTIME_PM_ON_BAT = "auto";
 
     # Battery thresholds (adjust BAT0/BAT1 based on your laptop model)
     START_CHARGE_THRESH_BAT0 = 75; # Starts charging when battery is below this %
     STOP_CHARGE_THRESH_BAT0 = 80;  # Stops charging when battery reaches this %
+
   };
 };
 
