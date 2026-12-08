@@ -131,7 +131,7 @@ services.tlp = {
     CPU_ENERGY_PERF_POLICY_ON_AC = "balance_performance";
     CPU_MIN_PERF_ON_AC = 0;
     CPU_MAX_PERF_ON_AC = 80;
-    CPU_BOOST_ON_AC = 1;
+    CPU_BOOST_ON_AC = 0;
     CPU_HWP_DYN_BOOST_ON_AC = 1;
     PLATFORM_PROFILE_ON_AC = "balanced";
 
@@ -143,6 +143,14 @@ services.tlp = {
 
   };
 };
+services.pipewire.extraConfig.pipewire."92-sample-rates" = {
+  "context.properties" = {
+    "default.clock.allowed-rates" = [ 44100 48000 88200 96000 192000 ];
+  };
+};
+
+services.openssh.enable = true;
+
 
  networking = {
 	hostName = "P15"; # Define your hostname
