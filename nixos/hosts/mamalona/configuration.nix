@@ -117,7 +117,7 @@ services.tlp = {
   settings = {
     CPU_DRIVER_OPMODE_ON_AC = "active";
     CPU_DRIVER_OPMODE_ON_BAT = "active";
-    CPU_SCALING_GOVERNOR_ON_AC = "powersave";
+    CPU_SCALING_GOVERNOR_ON_AC = "performance";
     CPU_SCALING_GOVERNOR_ON_BAT = "powersave";
 
     CPU_ENERGY_PERF_POLICY_ON_BAT = "power";
@@ -133,7 +133,7 @@ services.tlp = {
     CPU_MAX_PERF_ON_AC = 80;
     CPU_BOOST_ON_AC = 0;
     CPU_HWP_DYN_BOOST_ON_AC = 1;
-    PLATFORM_PROFILE_ON_AC = "balanced";
+    PLATFORM_PROFILE_ON_AC = "performance";
 
     RUNTIME_PM_ON_BAT = "auto";
 
