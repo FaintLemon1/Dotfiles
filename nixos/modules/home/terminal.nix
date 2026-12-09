@@ -51,7 +51,18 @@
   runapp
   tigervnc
 
-  minicom
+  minicom # shows uart 
+
+  libimobiledevice   # idevicepair, ideviceinfo, etc.
+  ifuse              # montar los Documentos de VOX/VLC
+  ideviceinstaller   # ver bundle IDs de las apps
+  ffmpeg             # convertir hi-res a 16/44.1
+  yt-dlp             # bajar audio de YouTube
+  picard
+
+
+
+
 	];
 
 programs.foot = {

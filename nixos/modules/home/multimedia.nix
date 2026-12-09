@@ -4,5 +4,6 @@
 		mpv
 		smplayer
 		vlc
+    cmus
 	];
 }

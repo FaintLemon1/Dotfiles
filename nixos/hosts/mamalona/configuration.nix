@@ -175,6 +175,8 @@ networking.firewall.interfaces."enp0s31f6" = {
   ];
 };
 
+services.usbmuxd.enable = true;
+
 #services.syncthing = {
 #    enable = true;
 #    group = "users";
