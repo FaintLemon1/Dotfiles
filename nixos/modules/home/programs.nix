@@ -8,6 +8,7 @@
     spotify
     #qbittorrent
     thunderbird
+    claude-code
   ];
 
 
