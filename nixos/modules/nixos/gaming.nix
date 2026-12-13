@@ -4,7 +4,10 @@
 
 {
   # Compatibilidad gráfica para juegos de 32 bits.
-  hardware.graphics.enable32Bit = true;
+  hardware.graphics = {
+    enable = true;
+    enable32Bit = true;
+  };
 
   programs.steam = {
     enable = true;

@@ -5,6 +5,7 @@
     gamemode
     prismlauncher
     discord
+    heroic
   ];
 
 }
