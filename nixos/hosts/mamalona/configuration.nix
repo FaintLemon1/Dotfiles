@@ -17,7 +17,7 @@
     ];
 
   # Bootloader
-  boot.loader.systemd-boot.enable = true;
+  boot.loader.systemd-boot.enable = lib.mkForce false;
   #boot.loader.systemd-boot.edk2-uefi-shell.enable = true;
   boot.kernelPackages = pkgs.linuxPackages_latest;  # Use latest kernel.
   boot.extraModprobeConfig = ''
@@ -25,6 +25,12 @@
   '';
   boot.binfmt.emulatedSystems = [ "aarch64-linux" ];
   boot.binfmt.preferStaticEmulators = true;
+
+  boot.lanzaboote = {
+    enable = true;
+    pkiBundle = "/var/lib/sbctl";
+  };
+
   # configuration.nix
 	
    # Set your time zone.
@@ -60,6 +66,11 @@
   # List packages installed in system profile. To search, run:
   # $ nix search wget
   environment.systemPackages = with pkgs; [
+
+  sbctl
+
+
+
 	wireplumber   # provee wpctl
 	bluez     
   

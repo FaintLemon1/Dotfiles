@@ -10,6 +10,11 @@
       inputs.home-manager.follows="home-manager";
     };
 
+    lanzaboote = {
+      url = "github:nix-community/lanzaboote";
+      inputs.nixpkgs.follows = "nixpkgs";
+};
+
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -20,7 +25,8 @@
     nixosConfigurations = { 
       mamalona = nixpkgs.lib.nixosSystem {
         modules = [
-          ./hosts/mamalona/configuration.nix
+        inputs.lanzaboote.nixosModules.lanzaboote
+        ./hosts/mamalona/configuration.nix
 
           home-manager.nixosModules.home-manager
           {
