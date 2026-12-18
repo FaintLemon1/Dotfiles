@@ -9,11 +9,12 @@
     #qbittorrent
     thunderbird
     claude-code
+    google-chrome
   ];
 
 
   programs.firefox = {
-    enable = true;
+    enable = false;
 
   languagePacks = [ "en-US" ];
 
