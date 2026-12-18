@@ -5,7 +5,7 @@
 	imports = [ # Include the results of the hardware scan.
       ./graphics.nix #for usage of nvidia cardgraphics
       ./hardware-configuration.nix
-      ../../modules/nixos/gaming.nix
+      #../../modules/nixos/gaming.nix
       ../../modules/nixos/shell.nix
       ../../modules/nixos/printing.nix
       #../../modules/nixos/networking.nix
