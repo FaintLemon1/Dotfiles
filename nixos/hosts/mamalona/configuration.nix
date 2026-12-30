@@ -83,6 +83,8 @@
   
   docker
   docker-compose
+
+  antigravity-cli
   ];
 
 

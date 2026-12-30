@@ -74,7 +74,10 @@ hl.config({
 	input = {
       		kb_layout = "us",
       		kb_variant = "intl",
-  }
+          touchpad = {
+            tap_to_click = false,
+          },
+  },
 })
 
 
