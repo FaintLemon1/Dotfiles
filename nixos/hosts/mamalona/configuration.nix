@@ -74,7 +74,6 @@
 	wireplumber   # provee wpctl
 	bluez     
   
-  geogebra
   hyprpolkitagent #hyprland
   rpi-imager  
 	wireplumber   # provee wpctl
